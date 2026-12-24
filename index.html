@@ -14,8 +14,44 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header">
+      <div class="header__container">
+        <h1 class="header__title">
+        &lt;/HTML&gt;
+        </h1>
+        <p class="header__description">
+          закрывающий тег
+        </p>
+      </div>
+    </header>
+    <main class="main">
+      <section class="main__post">
+        <h2 class="main__post-title">
+          Фритрек и нулевой спринт: Подготовка к работе
+        </h2>
+        <picture class="main__post-image">
+          <img src="./images/car.png" alt="" class="main__post-image__image" />
+        </picture>
+        <div class="main__post-content">
+          <p class="main__post-content__text">
+            Это было самое начало пути. На этом этапе важно было проникнуться основами и настроиться на учёбу. И, возможно, подумать, как новые знания могут повлиять на ваше будущее.
+          </p>
+          <p class="main__post-content__text">
+            Место для ваших воспоминаний о начале обучения.
+          </p>
+          <div class="main__post-content__buttons">
+            <button class="main__post-content__buttons-heart">
+              <svg xmlns="http://www.w3.org/2000/svg" class="like-icon">
+                <use href="./svg/heart_in_paths.svg#heart-in-path" />
+              </svg>
+            </button>
+            <button class="main__post-content__buttons-like">
+              <span class="like">Like</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
     <script src="./scripts/like.js"></script>
   </body>
 </html>

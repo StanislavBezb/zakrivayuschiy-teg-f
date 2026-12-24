@@ -11,6 +11,166 @@
 */
 
 .page {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
   min-inline-size: 320px;
   min-block-size: 100dvb;
+  background-image: 
+  repeating-linear-gradient(#d3d3d3 0 2px, transparent 2px 4px), 
+  repeating-linear-gradient(90deg, #d3d3d3 0 2px, transparent 2px 4px),
+  repeating-linear-gradient(#e7e7e7, #1a1a1a);
+  gap: 100px;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #000;
+  background-color: #fff;
+  inline-size: 100%;
+  max-inline-size: 700px;
+  block-size: 327px;
+  margin-top: 100px;
+}
+
+.header__container {
+  display: flex;
+  flex-direction: column;
+}
+
+.header__title {
+  font-family: 'Press Start', monospace;
+  font-size: 65px;
+  text-transform: uppercase;
+}
+
+.header__description {
+  font-family: 'Press Start', monospace;
+  font-size: 23px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  inline-size: 100%;
+  max-inline-size: 700px;
+}
+
+.main__post {
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  border: 2px solid #000;
+}
+
+.main__post-title {
+  font-family: 'Inter', Arial, Helvetica, sans-serif;
+  font-size: 18px;
+}
+
+.main__post-image {
+  border-top: 2px solid #000;
+  border-bottom: 2px solid #000;
+}
+
+.main__post-image__image {
+  display: block;
+  inline-size: 100%;
+  /* block-size: 100%; */
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: right;
+}
+
+.main__post-content {
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  gap: 25px;
+}
+
+.main__post-content__text {
+  font-family: 'Inter', Arial, Helvetica, sans-serif;
+  font-size: 18px;
+}
+
+.main__post-content__buttons {
+  display: flex;
+  justify-content: end;
+}
+
+.main__post-content__buttons-heart {
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  inline-size: 39px;
+  block-size: 36px;
+  cursor: pointer;
+}
+
+.main__post-content__buttons-heart svg {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+}
+
+svg .contour {
+  opacity: 1;
+}
+
+svg .main-body {
+  opacity: 0;
+}
+
+svg .core {
+  opacity: 0;
+}
+
+svg .sparks {
+  opacity: 0;
+}
+
+.main__post-content__buttons-like {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  inline-size: 130px;
+  block-size: 38px;
+  background-color: #fff;
+  border: 2px solid #000;
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.main__post-content__buttons-like::before {
+  content: "";
+  inline-size: 100%;
+  block-size: 100%;
+  position: absolute;
+  translate: -100%;
+  background-color: #000;
+  transition: translate 0.5s ease-in-out;
+}
+
+.main__post-content__buttons-like:hover::before {
+  translate: 0;
+  transition: translate 0.5s ease-in-out;
+}
+
+.like {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  inline-size: 100%;
+  block-size: 100%;
+  font-family: 'Press Start', monospace;
+  font-size: 14px;
+  color: #fff;
+  mix-blend-mode: difference;
 }
