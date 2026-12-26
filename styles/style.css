@@ -168,7 +168,6 @@
   animation: sparks-show 0.3s ease-in 0.3s;
 }
 
-
 .like-icon.is-liked:hover .core {
   fill: #ff0100;
   opacity: 1;
@@ -186,20 +185,6 @@
   transition: fill 0.3s linear 0.05s;
 }
 
-/* .like-icon.is-liked .core {
-  animation: heart-scale 0.3s ease-in 0.1s;
-}
-
-.like-icon.is-liked .main-body {
-  fill: #ff0100;
-  transition: fill 0.3s linear 0.05s;
-}
-
-.like-icon.is-liked .contour {
-  fill: #ff0100;
-  transition: fill 0.3s linear 0.06s;
-} */
-
 .main__post-content__buttons-like {
   display: flex;
   justify-content: center;
@@ -212,6 +197,15 @@
   padding: 0;
   overflow: hidden;
   cursor: pointer;
+}
+
+.main__post-content__buttons-heart:focus {
+  outline: none;
+}
+
+.main__post-content__buttons-heart:focus-visible {
+  outline: 2px solid #000;
+  transition: outline 0.3s ease;
 }
 
 .main__post-content__buttons-like::before {
@@ -229,7 +223,13 @@
   transition: translate 0.5s ease-in-out;
 }
 
-.like {
+.main__post-content__buttons-like:focus {
+  outline: none;
+  box-shadow: 2px 2px #000;
+  transition: box-shadow 0.3s ease;
+}
+
+.button__text {
   display: flex;
   justify-content: center;
   align-items: center;
