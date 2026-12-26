@@ -50,7 +50,7 @@
                 <path id="sparks" class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="#FF0000"/>
               </svg>
             </button>
-            <button class="main__post-content__buttons-like card__like-button">
+            <button class="button card__like-button">
               <span class="button__text">Like</span>
             </button>
           </div>
@@ -81,7 +81,7 @@
                 <path id="sparks" class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="#FF0000"/>
               </svg>
             </button>
-            <button class="main__post-content__buttons-like card__like-button">
+            <button class="button card__like-button">
               <span class="button__text">Like</span>
             </button>
           </div>
@@ -112,7 +112,7 @@
                 <path id="sparks" class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="#FF0000"/>
               </svg>
             </button>
-            <button class="main__post-content__buttons-like card__like-button">
+            <button class="button card__like-button">
               <span class="button__text">Like</span>
             </button>
           </div>
@@ -143,7 +143,7 @@
                 <path id="sparks" class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="#FF0000"/>
               </svg>
             </button>
-            <button class="main__post-content__buttons-like card__like-button">
+            <button class="button card__like-button">
               <span class="button__text">Like</span>
             </button>
           </div>
@@ -174,7 +174,7 @@
                 <path id="sparks" class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="#FF0000"/>
               </svg>
             </button>
-            <button class="main__post-content__buttons-like card__like-button">
+            <button class="button card__like-button">
               <span class="button__text">Like</span>
             </button>
           </div>
@@ -205,7 +205,7 @@
                 <path id="sparks" class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="#FF0000"/>
               </svg>
             </button>
-            <button class="main__post-content__buttons-like card__like-button">
+            <button class="button card__like-button">
               <span class="button__text">Like</span>
             </button>
           </div>
@@ -236,7 +236,7 @@
                 <path id="sparks" class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="#FF0000"/>
               </svg>
             </button>
-            <button class="main__post-content__buttons-like card__like-button">
+            <button class="button card__like-button">
               <span class="button__text">Like</span>
             </button>
           </div>
@@ -267,12 +267,33 @@
                 <path id="sparks" class="sparks" d="M36 13H39V16H36V13ZM27 27H30V30H27V27ZM18 33H21V36H18V33ZM9 27H12V30H9V27ZM24 0H27V3H24V0ZM33 3H36V6H33V3ZM3 3H6V6H3V3ZM12 0H15V3H12V0ZM0 13H3V16H0V13Z" fill="#FF0000"/>
               </svg>
             </button>
-            <button class="main__post-content__buttons-like card__like-button">
+            <button class="button card__like-button">
               <span class="button__text">Like</span>
             </button>
           </div>
         </div>
       </section>
+      <footer class="footer">
+        <button class="button" onclick="window['save-dialog'].showModal()">
+          <svg xmlns="http://www.w3.org/2000/svg" class="floppy">
+            <use href="./svg/floppy.svg#floppy"/>
+          </svg>
+          <span class="button__text">Сохранить на память</span>
+        </button>
+        <dialog id="save-dialog" class="save-dialog">
+          <div class="save-dialog__content">
+            <svg class="floppy">
+              <use href="./svg/floppy.svg#floppy"/>
+            </svg>
+            <span class="button__text">
+              Вставьте дискету, чтобы продолжить
+            </span>
+          </div>
+          <button class="button" onclick="window['save-dialog'].close()">
+            <span class="button__text">ОК</span>
+          </button>
+        </dialog>
+      </footer>
     </main>
     <script src="./scripts/like.js"></script>
   </body>

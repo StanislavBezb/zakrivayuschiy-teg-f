@@ -81,7 +81,6 @@
 .main__post-image__image {
   display: block;
   inline-size: 100%;
-  /* block-size: 100%; */
   aspect-ratio: 1 / 1;
   object-fit: cover;
   object-position: right;
@@ -186,7 +185,7 @@
   transition: fill 0.3s linear 0.05s;
 }
 
-.main__post-content__buttons-like {
+/* .main__post-content__buttons-like {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -198,7 +197,7 @@
   padding: 0;
   overflow: hidden;
   cursor: pointer;
-}
+} */
 
 .main__post-content__buttons-heart:focus {
   outline: none;
@@ -209,7 +208,7 @@
   transition: outline 0.3s ease;
 }
 
-.main__post-content__buttons-like::before {
+/* .main__post-content__buttons-like::before {
   content: "";
   inline-size: 100%;
   block-size: 100%;
@@ -228,7 +227,7 @@
   outline: none;
   box-shadow: 2px 2px #000;
   transition: box-shadow 0.3s ease;
-}
+} */
 
 .button__text {
   display: flex;
@@ -240,4 +239,81 @@
   font-size: 14px;
   color: #fff;
   mix-blend-mode: difference;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  inline-size: 100%;
+}
+
+.card__icon-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer__button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  border: 2px solid #000;  
+}
+
+.floppy {
+  fill: #fff;
+  width: 100px;
+  height: 40px;
+  scale: 0.5;
+  mix-blend-mode: difference;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* inline-size: 130px; */
+  /* block-size: 38px; */
+  background-color: #fff;
+  border: 2px solid #000;
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.button::before {
+  content: "";
+  inline-size: 100%;
+  block-size: 100%;
+  position: absolute;
+  translate: -100%;
+  background-color: #000;
+  transition: translate 0.5s ease-in-out;
+}
+
+.button:hover::before {
+  translate: 0;
+  transition: translate 0.5s ease-in-out;
+}
+
+.button:focus {
+  outline: none;
+  box-shadow: 2px 2px #000;
+  transition: box-shadow 0.3s ease;
+}
+
+.save-dialog:open {
+  display: flex;
+  flex-direction: column;
+  inline-size: 353px;
+  block-size: 191px;
+  background-color: #fff;
+  border: 2px solid #000;
+}
+
+.save-dialog__content {
+  display: flex;
+  flex-direction: row;
 }
