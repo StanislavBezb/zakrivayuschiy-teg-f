@@ -29,8 +29,7 @@
   align-items: center;
   border: 2px solid #000;
   background-color: #fff;
-  inline-size: 100%;
-  max-inline-size: 700px;
+  inline-size: clamp(23.4375rem, 16.29rem + 30.52vw, 43.75rem);
   block-size: 327px;
   margin-top: 100px;
 }
@@ -42,13 +41,13 @@
 
 .header__title {
   font-family: 'Press Start', monospace;
-  font-size: 65px;
+  font-size: clamp(3.0625rem, 2.71rem + 1.50vw, 4.0625rem);
   text-transform: uppercase;
 }
 
 .header__description {
   font-family: 'Press Start', monospace;
-  font-size: 23px;
+  font-size: clamp(0.875rem, 0.68rem + 0.85vw, 1.4375rem);
   text-transform: uppercase;
   text-align: center;
 }
@@ -56,29 +55,28 @@
 .main {
   display: flex;
   flex-direction: column;
-  inline-size: 100%;
-  max-inline-size: 700px;
+  inline-size: clamp(23.4375rem, 16.29rem + 30.52vw, 43.75rem);
   gap: 50px;
 }
 
-.main__post {
+.card {
   display: flex;
   flex-direction: column;
   background-color: #fff;
   border: 2px solid #000;
 }
 
-.main__post-title {
+.card-title {
   font-family: 'Inter', Arial, Helvetica, sans-serif;
   font-size: 18px;
 }
 
-.main__post-image {
+.card-image {
   border-top: 2px solid #000;
   border-bottom: 2px solid #000;
 }
 
-.main__post-image__image {
+.image {
   display: block;
   inline-size: 100%;
   aspect-ratio: 1 / 1;
@@ -86,24 +84,24 @@
   object-position: right;
 }
 
-.main__post-content {
+.card__content {
   display: flex;
   flex-direction: column;
   padding: 25px;
   gap: 25px;
 }
 
-.main__post-content__text {
+.card-text {
   font-family: 'Inter', Arial, Helvetica, sans-serif;
   font-size: 18px;
 }
 
-.main__post-content__buttons {
+.card__icon__container {
   display: flex;
   justify-content: end;
 }
 
-.main__post-content__buttons-heart {
+.card__icon-button {
   padding: 0;
   border: none;
   background-color: transparent;
@@ -112,10 +110,19 @@
   cursor: pointer;
 }
 
-.main__post-content__buttons-heart svg {
+.card__icon-button svg {
   inline-size: 100%;
   block-size: 100%;
   object-fit: contain;
+}
+
+.card__icon-button:focus {
+  outline: none;
+}
+
+.card__icon-button:focus-visible {
+  outline: 2px solid #000;
+  transition: outline 0.3s ease;
 }
 
 .like-icon {
@@ -185,50 +192,6 @@
   transition: fill 0.3s linear 0.05s;
 }
 
-/* .main__post-content__buttons-like {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  inline-size: 130px;
-  block-size: 38px;
-  background-color: #fff;
-  border: 2px solid #000;
-  position: relative;
-  padding: 0;
-  overflow: hidden;
-  cursor: pointer;
-} */
-
-.main__post-content__buttons-heart:focus {
-  outline: none;
-}
-
-.main__post-content__buttons-heart:focus-visible {
-  outline: 2px solid #000;
-  transition: outline 0.3s ease;
-}
-
-/* .main__post-content__buttons-like::before {
-  content: "";
-  inline-size: 100%;
-  block-size: 100%;
-  position: absolute;
-  translate: -100%;
-  background-color: #000;
-  transition: translate 0.5s ease-in-out;
-}
-
-.main__post-content__buttons-like:hover::before {
-  translate: 0;
-  transition: translate 0.5s ease-in-out;
-}
-
-.main__post-content__buttons-like:focus {
-  outline: none;
-  box-shadow: 2px 2px #000;
-  transition: box-shadow 0.3s ease;
-} */
-
 .button__text {
   display: flex;
   justify-content: center;
@@ -244,7 +207,7 @@
 .footer {
   display: flex;
   justify-content: center;
-  inline-size: 100%;
+  inline-size: clamp(23.4375rem, 16.29rem + 30.52vw, 43.75rem);
 }
 
 .card__icon-button {
@@ -273,8 +236,6 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  /* inline-size: 130px; */
-  /* block-size: 38px; */
   background-color: #fff;
   border: 2px solid #000;
   position: relative;
