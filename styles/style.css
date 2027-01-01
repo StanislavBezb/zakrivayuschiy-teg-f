@@ -83,6 +83,18 @@
   border-top: 2px solid #000;
   border-bottom: 2px solid #000;
   /* block-size: 375px; */
+  position: relative;
+}
+
+.card-image::after {
+  content: "</HTML>";
+  font-family: 'Press Start', monospace;
+  font-size: 14px;
+  color: black;
+  position: absolute;
+  top: 23px;
+  right: 25px;
+  mix-blend-mode: hard-light;
 }
 
 .image {
@@ -363,3 +375,11 @@
     border: 2px solid #000;
   }
 }
+
+@supports((text-stroke: 1px #000000) or (-webkit-text-stroke: 1px #000000)) {
+  .card-image::after {
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.5);
+    text-stroke: 1px rgba(255, 255, 255, 0.5);
+    text-shadow: none;
+  }
+} 
