@@ -276,9 +276,11 @@
     </main>
     <footer class="footer">
       <button class="button footer__button" onclick="window['save-dialog'].showModal()">
-        <svg xmlns="http://www.w3.org/2000/svg" class="floppy floppy-button">
-          <use href="./svg/floppy.svg#floppy"/>
-        </svg>
+        <div class="floppy-button__container">
+          <svg xmlns="http://www.w3.org/2000/svg" class="floppy floppy-button">
+            <use href="./svg/floppy.svg#floppy"/>
+          </svg>
+        </div>
         <span class="button__text">Сохранить на память</span>
       </button>
       <dialog id="save-dialog" class="save-dialog">

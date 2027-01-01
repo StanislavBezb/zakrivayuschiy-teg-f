@@ -25,19 +25,21 @@
 
 .header {
   display: flex;
-  justify-content: center;
+  /* justify-content: center; */
   /* align-items: center; */
   border: 2px solid #000;
   background-color: #fff;
-  inline-size: clamp(23.4375rem, 16.29rem + 30.52vw, 43.75rem);
-  block-size: 327px;
-  margin-top: 100px;
+  inline-size: clamp(23.4375rem, 16.20rem + 30.89vw, 44rem);
+  /* block-size: 327px; */
+  block-size: clamp(20.4375rem, 19.45rem + 4.23vw, 23.25rem);
+  margin-top: 98px;
 }
 
 .header__container {
   display: flex;
   flex-direction: column;
-  margin-top: 115px;
+  /* margin-top: 115px; */
+  margin: auto;
   gap: 15px;
 }
 
@@ -59,7 +61,7 @@
   flex-direction: column;
   inline-size: clamp(23.4375rem, 16.29rem + 30.52vw, 43.75rem);
   gap: 49px;
-  margin-top: 100px;
+  margin-top: 96px;
 }
 
 .card {
@@ -80,7 +82,7 @@
 .card-image {
   border-top: 2px solid #000;
   border-bottom: 2px solid #000;
-  block-size: 375px;
+  /* block-size: 375px; */
 }
 
 .image {
@@ -208,7 +210,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  inline-size: 100%;
+  /* inline-size: 100%; */
   /* block-size: 100%; */
   font-family: 'Press Start', monospace;
   font-size: 14px;
@@ -220,8 +222,8 @@
   display: flex;
   justify-content: center;
   /* inline-size: clamp(23.4375rem, 16.29rem + 30.52vw, 43.75rem); */
-  inline-size: 306px;
-  block-size: 84px;
+  inline-size: 335px;
+  block-size: 55px;
   margin-top: 50px;
   margin-bottom: 100px;
 }
@@ -233,7 +235,7 @@
 }
 
 .footer__button {
-  flex-direction: column; 
+  flex-direction: row; 
   inline-size: 100%;
 }
 
@@ -246,8 +248,14 @@
   mix-blend-mode: difference;
 }
 
+.floppy-button__container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 .floppy-button {
-  scale: 0.75;
+  scale: 0.6;
 }
 
 .button {
@@ -286,7 +294,7 @@
 .save-dialog:open {
   display: flex;
   flex-direction: column;
-  inline-size: 341px;
+  inline-size: 353px;
   block-size: 191px;
   padding: 0;
   background-color: #fff;
@@ -315,4 +323,43 @@
 .save-dialog__button {
   margin: auto 40px 30px 40px;
   block-size: 38px;
+}
+
+@media (width <= 375px) {
+  .header {
+    margin-top: 100px;
+  }
+
+  .main {
+    margin-top: 100px;
+  }
+
+  .footer {
+    display: flex;
+    justify-content: center;
+    /* inline-size: clamp(23.4375rem, 16.29rem + 30.52vw, 43.75rem); */
+    inline-size: 306px;
+    block-size: 84px;
+    margin-top: 50px;
+    margin-bottom: 100px;
+  }
+
+  .footer__button {
+    flex-direction: column; 
+    inline-size: 100%;
+  }
+
+  .floppy-button {
+    scale: 0.75;
+  }
+
+  .save-dialog:open {
+    display: flex;
+    flex-direction: column;
+    inline-size: 341px;
+    block-size: 191px;
+    padding: 0;
+    background-color: #fff;
+    border: 2px solid #000;
+  }
 }
